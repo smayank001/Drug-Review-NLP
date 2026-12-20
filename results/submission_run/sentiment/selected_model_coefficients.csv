@@ -1,0 +1,61 @@
+feature,coefficient,direction
+tfidf:worse,-8.326945206264796,negative
+tfidf:gained,-7.439824408035637,negative
+tfidf:disappointed,-7.015083662368224,negative
+tfidf:heart,-6.371680737643214,negative
+tfidf:stopped taking,-6.346008103062153,negative
+tfidf:hopes,-5.9189360861464975,negative
+tfidf:wouldn recommend,-5.883663900542496,negative
+tfidf:removed,-5.8284049533134885,negative
+tfidf:glad works,-5.232398284625325,negative
+tfidf:good thing,-5.108040761240616,negative
+tfidf:ruined,-4.976517111125036,negative
+tfidf:vision,-4.918205949325492,negative
+tfidf:don recommend,-4.896300647998356,negative
+tfidf:bleeding,-4.8722524163091965,negative
+tfidf:stay away,-4.820714362995744,negative
+tfidf:useless,-4.817545288295943,negative
+tfidf:waste,-4.734374953804579,negative
+tfidf:nightmare,-4.703473086937861,negative
+tfidf:took,-4.646619166020349,negative
+tfidf:worst,-4.603919910756824,negative
+tfidf:doesn work,-4.598566090252354,negative
+tfidf:caused,-4.575450471061361,negative
+tfidf:switching,-4.443364598427071,negative
+tfidf:garbage,-4.440174268605996,negative
+tfidf:thought,-4.390780961925441,negative
+tfidf:ineffective,-4.372320030382243,negative
+tfidf:better results,-4.368796991004867,negative
+tfidf:hoping,-4.344833544500278,negative
+tfidf:improvement,-4.342328497485034,negative
+tfidf:developed,-4.309853219024443,negative
+tfidf:love,9.68080664270289,positive
+tfidf:changed life,8.65228128680853,positive
+tfidf:amazing,7.5988656030975275,positive
+tfidf:saved,7.396473195074043,positive
+tfidf:works,7.19111530854678,positive
+tfidf:years,6.906042544736511,positive
+tfidf:miracle,6.68527226646531,positive
+tfidf:downside,6.365811772229765,positive
+tfidf:complaint,6.189164733223371,positive
+tfidf:cleared,6.1275219317930105,positive
+tfidf:wonders,5.849392935919246,positive
+tfidf:cured,5.691228145505246,positive
+tfidf:overall,5.676335531262494,positive
+tfidf:gone,5.366986011698181,positive
+tfidf:excellent,5.344112207442425,positive
+tfidf:far good,5.3017395355894985,positive
+tfidf:pain free,5.2986679989990115,positive
+tfidf:saver,5.215659214504564,positive
+tfidf:far,5.145994987048698,positive
+tfidf:highly recommend,5.116775692566678,positive
+tfidf:life saver,5.055281389892941,positive
+tfidf:haven gained,5.026882003016294,positive
+tfidf:did experience,5.022514756823725,positive
+tfidf:complaints,4.9145131720589195,positive
+tfidf:best,4.8474098762701905,positive
+tfidf:wonderful,4.841446494724457,positive
+tfidf:condom,4.813357302669407,positive
+tfidf:manageable,4.7246539747525,positive
+tfidf:saved life,4.528468833743764,positive
+tfidf:worry,4.471041154557035,positive

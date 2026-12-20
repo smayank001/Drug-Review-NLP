@@ -1,0 +1,62 @@
+{
+  "train_source": "data\\drugsComTrain (2).csv",
+  "test_source": "data\\drugsComTest (1).csv",
+  "train_rows_raw": 161297,
+  "test_rows_raw": 53766,
+  "train_rows_cleaned_with_neutral": 159498,
+  "test_rows_cleaned_with_neutral": 53200,
+  "train_rows_binary": 145337,
+  "test_rows_binary": 48438,
+  "neutral_excluded_train": 14161,
+  "neutral_excluded_test": 4762,
+  "random_state": 42,
+  "versions": {
+    "python": "3.13.9",
+    "numpy": "2.5.1",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.10.0"
+  },
+  "test_policy": "Final test evaluation excludes normalized review texts also present in training; test labels are not used in this filter or model selection.",
+  "sentiment_selected_model": {
+    "classifier": "logistic_regression",
+    "representation": "tfidf_plus_sentiment_plus_metadata",
+    "C": 2.0,
+    "validation_macro_f1": 0.8387209754855959,
+    "validation_roc_auc": 0.9322196007898931,
+    "n_iter": 1421,
+    "max_iter": 5000,
+    "converged": true
+  },
+  "topic_sample": {
+    "sampling": "Deduplicate by normalized review hash, then uniform random sample from the cleaned training split only",
+    "random_state": 42,
+    "available_unique_training_reviews": 111207,
+    "sampled_documents": 12000,
+    "topic_counts": [
+      5,
+      8,
+      12
+    ],
+    "top_words_per_topic": 12,
+    "count_vectorizer": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 5,
+      "max_features": 12000,
+      "stop_words": "english"
+    },
+    "tfidf_vectorizer": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 5,
+      "max_features": 12000,
+      "stop_words": "english"
+    },
+    "fit_on_test_data": false
+  }
+}

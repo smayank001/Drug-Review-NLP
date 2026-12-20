@@ -1,0 +1,5 @@
+model,topic_count,reference_seed,repeat_seed,mean_matched_top_word_jaccard
+LDA,8,42,43,0.3965236904478391
+LDA,8,42,44,0.38063725490196076
+NMF,8,42,43,1.0
+NMF,8,42,44,1.0

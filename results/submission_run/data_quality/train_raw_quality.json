@@ -1,0 +1,48 @@
+{
+  "source": "data\\drugsComTrain (2).csv",
+  "raw_rows": 161297,
+  "columns": [
+    "Unnamed: 0",
+    "drugName",
+    "condition",
+    "review",
+    "rating",
+    "date",
+    "usefulCount"
+  ],
+  "missing_values": {
+    "Unnamed: 0": 0,
+    "drugName": 0,
+    "condition": 899,
+    "review": 0,
+    "rating": 0,
+    "date": 0,
+    "usefulCount": 0
+  },
+  "exact_duplicate_rows": 0,
+  "parser_warnings": [],
+  "empty_reviews": 0,
+  "duplicate_review_text_rows": 48968,
+  "html_entity_review_rows": 104393,
+  "duplicate_normalized_review_rows": 48972,
+  "invalid_or_missing_ratings": 0,
+  "rating_distribution": {
+    "1.0": 21619,
+    "2.0": 6931,
+    "3.0": 6513,
+    "4.0": 5012,
+    "5.0": 8013,
+    "6.0": 6343,
+    "7.0": 9456,
+    "8.0": 18890,
+    "9.0": 27531,
+    "10.0": 50989
+  },
+  "rating_label_counts": {
+    "positive_ge_7": 106866,
+    "neutral_5_6": 14356,
+    "negative_le_4": 40075
+  },
+  "missing_condition_rows": 899,
+  "scraping_artifact_condition_rows": 900
+}

@@ -1,0 +1,31 @@
+{
+  "sampling": "Deduplicate by normalized review hash, then uniform random sample from the cleaned training split only",
+  "random_state": 42,
+  "available_unique_training_reviews": 111207,
+  "sampled_documents": 12000,
+  "topic_counts": [
+    5,
+    8,
+    12
+  ],
+  "top_words_per_topic": 12,
+  "count_vectorizer": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 5,
+    "max_features": 12000,
+    "stop_words": "english"
+  },
+  "tfidf_vectorizer": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 5,
+    "max_features": 12000,
+    "stop_words": "english"
+  },
+  "fit_on_test_data": false
+}

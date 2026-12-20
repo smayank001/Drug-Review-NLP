@@ -1,0 +1,28 @@
+{
+  "LDA": {
+    "topic_count": 8,
+    "reference_seed": 42,
+    "repeat_seeds": [
+      43,
+      44
+    ],
+    "mean_matched_top_word_jaccard": 0.3885804726748999,
+    "scores_by_seed": {
+      "43": 0.3965236904478391,
+      "44": 0.38063725490196076
+    }
+  },
+  "NMF": {
+    "topic_count": 8,
+    "reference_seed": 42,
+    "repeat_seeds": [
+      43,
+      44
+    ],
+    "mean_matched_top_word_jaccard": 1.0,
+    "scores_by_seed": {
+      "43": 1.0,
+      "44": 1.0
+    }
+  }
+}

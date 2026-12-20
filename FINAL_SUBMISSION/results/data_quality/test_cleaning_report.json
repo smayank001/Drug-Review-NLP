@@ -1,0 +1,57 @@
+{
+  "source": "data\\drugsComTest (1).csv",
+  "raw_rows": 53766,
+  "columns": [
+    "Unnamed: 0",
+    "drugName",
+    "condition",
+    "review",
+    "rating",
+    "date",
+    "usefulCount"
+  ],
+  "missing_values": {
+    "Unnamed: 0": 0,
+    "drugName": 0,
+    "condition": 295,
+    "review": 0,
+    "rating": 0,
+    "date": 0,
+    "usefulCount": 0
+  },
+  "exact_duplicate_rows": 0,
+  "parser_warnings": [],
+  "empty_reviews": 0,
+  "duplicate_review_text_rows": 5486,
+  "html_entity_review_rows": 34940,
+  "duplicate_normalized_review_rows": 5487,
+  "invalid_or_missing_ratings": 0,
+  "rating_distribution": {
+    "1.0": 7299,
+    "2.0": 2334,
+    "3.0": 2205,
+    "4.0": 1659,
+    "5.0": 2710,
+    "6.0": 2119,
+    "7.0": 3091,
+    "8.0": 6156,
+    "9.0": 9177,
+    "10.0": 17016
+  },
+  "rating_label_counts": {
+    "positive_ge_7": 35440,
+    "neutral_5_6": 4829,
+    "negative_le_4": 13497
+  },
+  "missing_condition_rows": 295,
+  "scraping_artifact_condition_rows": 271,
+  "cleaned_rows_with_neutral": 53200,
+  "excluded_neutral_rows": 4762,
+  "usable_binary_rows": 48438,
+  "cleaned_sentiment_counts": {
+    "positive": 35083,
+    "negative": 13355,
+    "neutral": 4762
+  },
+  "processed_output": "data\\processed_submission_run\\test_preprocessed.csv.gz"
+}
