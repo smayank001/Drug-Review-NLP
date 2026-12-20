@@ -2,9 +2,6 @@
 
 **Sentiment classification and topic modelling of online drug reviews**
 
-Course project for Text Mining & Search, MSc Data Science, University of Milano-Bicocca.  
-Author: Divyansh Saxena.
-
 This project analyzes the UCI Drugs.com Drug Review dataset to:
 
 1. classify reviews as positive or negative from rating-derived labels; and
